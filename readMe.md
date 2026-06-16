@@ -103,6 +103,11 @@ It helps:
 * Notifications: SMS Gateway (Africa’s Talking / Twilio)
 
 ---
+## System Architecture
+
+<img width="1536" height="1024" alt="StormIQ system architecture overview" src="https://github.com/user-attachments/assets/83b71757-5693-4f99-bbca-6a20530b99ab" />
+
+---
 
 ## Project Structure
 
